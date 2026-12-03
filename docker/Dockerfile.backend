@@ -1,0 +1,26 @@
+
+FROM node:24-alpine
+
+WORKDIR /app
+RUN npm install -g npm@11.12.1
+
+# Copy root configuration files
+COPY package.json package-lock.json turbo.json tsconfig.json ./
+
+# Copy applications
+COPY apps ./apps
+
+# Copy packages
+COPY packages ./packagess
+
+# Install dependencies
+RUN npm install
+
+
+
+# Build project
+RUN npm run build
+
+# Start application
+CMD ["npm", "run", "start-user-app"]
+
