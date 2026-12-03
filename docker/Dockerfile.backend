@@ -11,7 +11,7 @@ COPY package.json package-lock.json turbo.json ./
 COPY apps ./apps
 
 # Copy packages
-COPY packages ./packagess
+COPY packages ./packages
 
 # Install dependencies
 RUN npm install
