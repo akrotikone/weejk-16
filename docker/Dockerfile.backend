@@ -5,7 +5,7 @@ WORKDIR /app
 RUN npm install -g npm@11.12.1
 
 # Copy root configuration files
-COPY package.json package-lock.json turbo.json tsconfig.json ./
+COPY package.json package-lock.json turbo.json ./
 
 # Copy applications
 COPY apps ./apps
