@@ -27,7 +27,7 @@ jobs:
         context: .
         file: ./docker/Dockerfile.backend
         push: true
-        tags: 100xdevs/web-app:latest
+        tags: akrutikone/week-16:latest
 
     - name: Verify Pushed Image
       run: docker pull akrutikone/week-16:latest
